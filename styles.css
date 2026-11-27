@@ -99,3 +99,19 @@ strong,b,th,.mobile-toolbar span,.mobile-menu-heading{font-weight:700}
 #app .action-menu summary{background:var(--panel-inner)}
 #app.menu-open nav{border-right:1px solid var(--accent)}
 @media screen and (max-width:600px){#app nav{box-shadow:4px 0 20px #0002}}
+
+.menu-icon{display:none}
+@media screen and (max-width:600px){
+#app nav{width:min(82vw,320px);padding:24px 16px;gap:5px;border-radius:0 18px 18px 0;background:#fdfbf8}
+#app nav .mobile-menu-heading{padding:0 0 20px;margin:0 0 12px;border-bottom:1px solid #e5d6d5;gap:8px}
+.menu-brand{display:flex;flex-direction:column;gap:5px;min-width:0}
+.menu-brand strong{font-family:'Playfair Display',serif;font-size:21px;letter-spacing:.8px;font-weight:400}
+.menu-brand small{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#8c7775}
+#app nav .mobile-menu-heading button{border:0!important;background:transparent!important;font-size:20px;min-height:36px;padding:5px 10px}
+#app nav>button[data-page]{display:flex;align-items:center;gap:12px;border:1px solid transparent!important;border-radius:10px;padding:12px 13px;min-height:46px;font-weight:500}
+#app nav>button[data-page].alt{background:transparent;color:var(--ink)}
+#app nav>button[data-page]:not(.alt){background:#f0e4e5;color:#302b28;border-color:#c9a3ac!important;font-weight:700}
+#app nav>button[data-page] .menu-icon{display:block;width:21px;height:21px;flex:0 0 21px;color:#92777e}
+#app nav>button[data-page="Notifications"]{display:none!important}
+#app nav>button[data-page="Paramètres"]{margin-top:12px;border-top:1px solid #e5d6d5!important}
+}
