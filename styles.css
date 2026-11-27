@@ -90,7 +90,7 @@ strong,b,th,.mobile-toolbar span,.mobile-menu-heading{font-weight:700}
 @media screen and (max-width:600px){#app nav{background:var(--cream);box-shadow:inset -7px 0 16px -8px #e4006d35,4px 0 20px #0002}}
 
 /* Crème chaleureux et contours rose poudré, commun aux deux portails. */
-:root{--accent:#c9a3ac;--accent-dark:#a67e89;--panel:#f2ebe1;--panel-inner:#ede4d8;--line:#d9cbbd;--edge-glow:inset 0 0 12px rgba(185,135,149,.035)}
+:root{--accent:#c9a3ac;--accent-dark:#a67e89;--panel:#fdfbf8;--panel-inner:#faf7f2;--line:#d9cbbd;--edge-glow:inset 0 0 12px rgba(185,135,149,.035)}
 #view section,#app dialog,#app details[open]:not(.action-menu),#app .action-menu-panel{background:var(--panel)!important;border-color:var(--accent)!important}
 #view .tile,#view button.tile{background:var(--panel-inner)!important;border-color:#d4b9bd!important;box-shadow:none}
 #view section [style*="background:#f6f2ed"],#view section [style*="background: #f6f2ed"],#view tbody tr{background:var(--panel-inner)!important}
