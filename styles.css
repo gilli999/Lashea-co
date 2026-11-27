@@ -45,15 +45,15 @@ td:only-child::before{display:none}
 /* LASHÉA — accent HydraBoost */
 :root{--accent:#e4006d;--accent-dark:#b90053;--blush:#fce8ef}
 #view section, #app dialog{border:1px solid var(--accent)!important;border-radius:12px}
-#app button:not(.alt):not([style*="background"]):not([data-menu]):not([data-page="Notifications"]){background:var(--accent-dark);border-color:var(--accent-dark)}
-#app button.alt{border-color:var(--accent);color:var(--accent-dark)}
+#app button:not(.alt):not([style*="background"]):not([data-menu]):not([data-page="Notifications"]){background:var(--ink);border-color:var(--ink)}
+#app button.alt{border-color:var(--line);color:var(--ink)}
 #app .notice{background:var(--blush)}
-#app nav button:not(.alt){background:var(--accent-dark);border-color:var(--accent-dark)}
+#app nav button:not(.alt){background:var(--ink);border-color:var(--ink)}
 #app nav{border-radius:10px}
 #app.menu-open nav{border-right:2px solid var(--accent)}
-#app details[open]:not(.action-menu){border:1px solid var(--accent);border-radius:9px;padding:10px;background:var(--blush)}
+#app details[open]:not(.action-menu){border:1px solid var(--accent);border-radius:9px;padding:10px;background:white}
 #app .action-menu{position:relative;flex:none}
-#app .action-menu summary{list-style:none;cursor:pointer;font-size:24px;line-height:1;display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--accent);border-radius:9px;color:var(--accent-dark);background:white}
+#app .action-menu summary{list-style:none;cursor:pointer;font-size:24px;line-height:1;display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--accent);border-radius:9px;color:var(--ink);background:white}
 #app .action-menu summary::-webkit-details-marker{display:none}
 #app .action-menu-panel{position:absolute;right:0;top:calc(100% + 5px);z-index:20;background:white;border:1px solid var(--accent);border-radius:12px;padding:5px;width:min(270px,76vw);box-shadow:0 8px 24px #302b2826}
 #app .action-menu-panel button[data-act]{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;text-align:left;white-space:normal;background:white!important;color:var(--ink)!important;border:0!important;border-radius:6px;padding:10px;margin:0;font-weight:500}
@@ -70,3 +70,21 @@ td:only-child::before{display:none}
 #app .action-menu-panel button[data-act="resellerRates"]::before{content:'$'}
 #app button:focus-visible,header .logo:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #app dialog::backdrop{background:#302b2855}
+
+/* Finition sobre : rose limité aux contours, fondu intérieur discret. */
+:root{--ink:#211f1e;--accent:#d90065;--edge-glow:inset 0 0 13px 1px rgba(228,0,109,.09)}
+body{color:var(--ink)}
+h1,h2,h3{font-weight:700}
+.logo{font-weight:400}
+strong,b,th,.mobile-toolbar span,.mobile-menu-heading{font-weight:700}
+#view section,#app dialog,#app .action-menu-panel,#app details[open]:not(.action-menu){box-shadow:var(--edge-glow);border-color:var(--accent)}
+#app .action-menu-panel{box-shadow:var(--edge-glow),0 8px 24px #302b281a}
+#app .notice{background:#efe7de;color:var(--ink)}
+#app nav button.alt{background:white;color:var(--ink);border-color:var(--line);font-weight:600}
+#app nav button:not(.alt):not([data-menu]){background:var(--ink);color:white;border-color:var(--ink);font-weight:600}
+#app nav .mobile-menu-heading button{background:white!important;color:var(--ink)!important;border-color:var(--line)!important}
+#app .action-menu summary{border-color:var(--line);color:var(--ink)}
+#app .action-menu-panel button::before{color:var(--ink)}
+#app .action-menu-panel button:hover,#app .action-menu-panel button:focus-visible{background:#faf7f2!important}
+#app .muted,#app td::before{color:var(--ink)}
+@media screen and (max-width:600px){#app nav{background:var(--cream);box-shadow:inset -7px 0 16px -8px #e4006d35,4px 0 20px #0002}}
