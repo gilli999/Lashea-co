@@ -115,3 +115,5 @@ strong,b,th,.mobile-toolbar span,.mobile-menu-heading{font-weight:700}
 #app nav>button[data-page="Notifications"]{display:none!important}
 #app nav>button[data-page="Paramètres"]{margin-top:12px;border-top:1px solid #e5d6d5!important}
 }
+
+@media screen and (max-width:600px){#app nav>button[data-page]:not(.alt){background:#f0e4e5!important;color:#302b28!important;border-color:#c9a3ac!important}#app nav>button[data-page]:not(.alt) .menu-icon{color:#79545f!important}}
