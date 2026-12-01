@@ -151,3 +151,8 @@ body.admin-compact #view td{padding:4px 0}
 body.admin-compact #view button:not(.tile){min-height:44px}
 body.admin-compact #view .action-menu summary{width:44px;height:44px}
 }
+
+body.admin-compact #view div[style*="justify-content:space-between"][style*="margin:8px 0"]{margin:3px 0!important;line-height:1.3}
+body.admin-compact #view .admin-card-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-items:start}
+body.admin-compact #view .admin-card-grid>section{margin:0;min-width:0}
+@media(min-width:800px){body.admin-compact #app{max-width:1500px;width:96%;padding:8px}body.admin-compact #view .admin-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body.admin-compact #view section{padding:8px;margin:5px 0}body.admin-compact #view .admin-card-grid>section{margin:0}body.admin-compact #view .admin-card-grid section div[style*="display:grid;gap:8px;margin-top:12px"]{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:5px!important}body.admin-compact #view .admin-card-grid button[data-act]{white-space:normal;font-size:12px}body.admin-compact #view .admin-card-grid button[data-act="resellerPayments"],body.admin-compact #view .admin-card-grid button[data-act="resellerRequests"],body.admin-compact #view .admin-card-grid button[data-act="openReseller"]{height:auto!important;min-height:36px!important}}
