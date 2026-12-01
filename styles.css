@@ -156,3 +156,18 @@ body.admin-compact #view div[style*="justify-content:space-between"][style*="mar
 body.admin-compact #view .admin-card-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-items:start}
 body.admin-compact #view .admin-card-grid>section{margin:0;min-width:0}
 @media(min-width:601px){body.admin-compact #app{max-width:1500px;width:96%;padding:8px}body.admin-compact #view .admin-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body.admin-compact #view section{padding:8px;margin:5px 0}body.admin-compact #view .admin-card-grid>section{margin:0}body.admin-compact #view .admin-card-grid section div[style*="display:grid;gap:8px;margin-top:12px"]{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:5px!important}body.admin-compact #view .admin-card-grid button[data-act]{white-space:normal;font-size:12px}body.admin-compact #view .admin-card-grid button[data-act="resellerPayments"],body.admin-compact #view .admin-card-grid button[data-act="resellerRequests"],body.admin-compact #view .admin-card-grid button[data-act="openReseller"]{height:auto!important;min-height:36px!important}}
+
+/* Toutes les rubriques administrateur */
+body.admin-compact #view section{padding:8px!important;margin:5px 0}
+body.admin-compact #view [style*="padding:12px"]{padding:7px!important}
+body.admin-compact #view [style*="margin:16px 0"]{margin:6px 0!important}
+body.admin-compact #view [style*="margin:8px 0"]{margin:4px 0!important}
+body.admin-compact #view button[data-act="notificationOpen"]{padding:7px 9px!important;gap:8px!important;border-radius:8px!important;line-height:1.3}
+body.admin-compact #view button[data-act="notificationOpen"]>span:first-child{font-size:18px!important}
+body.admin-compact #view label[style*="margin:10px"]{margin:5px 0!important}
+body.admin-compact #view label[style*="padding:12px 0"]{padding:5px 0!important;flex-direction:row}
+body.admin-compact #view input[type=checkbox]{min-height:18px;width:18px}
+body.admin-compact #view .admin-dashboard-grid{display:grid;gap:6px}
+body.admin-compact #view .admin-card-grid>section{margin:0}
+@media(min-width:601px){body.admin-compact #view .admin-dashboard-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}body.admin-compact #view #accountCards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;align-items:start}body.admin-compact #view #accountCards>section{margin:0}body.admin-compact #view[data-admin-page="Paramètres"] form[data-action="settingsPayment"]{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-items:end}body.admin-compact #view[data-admin-page="Paramètres"] form[data-action="settingsPayment"]>h3,body.admin-compact #view[data-admin-page="Paramètres"] form[data-action="settingsPayment"]>p{grid-column:1/-1}body.admin-compact #view[data-admin-page="Notifications"] button[data-act="notificationOpen"]{min-height:0}body.admin-compact #view[data-admin-page="Détail état de compte"]>section{max-width:900px}body.admin-compact #view[data-admin-page="Ventes revendeur"]>section{max-width:1000px}}
+@media(max-width:600px){body.admin-compact #view .admin-dashboard-grid{grid-template-columns:1fr}body.admin-compact #view .admin-dashboard-grid>section{margin:0}body.admin-compact #view button[data-act="notificationOpen"]{min-height:44px}}
