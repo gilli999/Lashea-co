@@ -117,3 +117,37 @@ strong,b,th,.mobile-toolbar span,.mobile-menu-heading{font-weight:700}
 }
 
 @media screen and (max-width:600px){#app nav>button[data-page]:not(.alt){background:#f0e4e5!important;color:#302b28!important;border-color:#c9a3ac!important}#app nav>button[data-page]:not(.alt) .menu-icon{color:#79545f!important}}
+
+/* Densité du portail propriétaire uniquement */
+body.admin-compact #app{padding:8px}
+body.admin-compact header{padding:7px 12px}
+body.admin-compact #app h1{margin:6px 0;font-size:22px}
+body.admin-compact #app h2{margin:0 0 6px;font-size:18px}
+body.admin-compact #app h3{margin:8px 0 5px;font-size:15px}
+body.admin-compact #view section{padding:9px;margin:6px 0;border-radius:9px}
+body.admin-compact #view .tile{padding:8px;margin:0}
+body.admin-compact #view .tile strong{font-size:20px;margin-top:2px}
+body.admin-compact #view p{margin:3px 0 5px}
+body.admin-compact #view hr{margin:6px 0}
+body.admin-compact #view form{gap:6px;margin:6px 0}
+body.admin-compact #view td,body.admin-compact #view th{padding:5px 6px}
+body.admin-compact #view [style*="padding:10px"]{padding:7px!important}
+body.admin-compact #view [style*="gap:10px"]{gap:7px!important}
+body.admin-compact #view [style*="margin-top:12px"]{margin-top:8px!important}
+body.admin-compact #view [style*="display:grid;gap:8px;margin-top:12px"]{gap:6px!important}
+body.admin-compact #view .action-menu summary{width:34px;height:34px}
+body.admin-compact #app footer{padding:12px 8px!important}
+@media(min-width:601px){
+body.admin-compact #view button:not(.tile){min-height:32px;padding:6px 9px}
+body.admin-compact #view button[data-act="resellerPayments"],body.admin-compact #view button[data-act="resellerRequests"],body.admin-compact #view button[data-act="openReseller"]{height:34px!important;min-height:34px!important}
+body.admin-compact #app nav{margin:6px 0}
+}
+@media(max-width:600px){
+body.admin-compact #view section{padding:8px;margin:6px 0}
+body.admin-compact #view .tile{padding:7px}
+body.admin-compact #view tbody{gap:5px}
+body.admin-compact #view tbody tr{padding:3px 7px}
+body.admin-compact #view td{padding:4px 0}
+body.admin-compact #view button:not(.tile){min-height:44px}
+body.admin-compact #view .action-menu summary{width:44px;height:44px}
+}
