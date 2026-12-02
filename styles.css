@@ -310,3 +310,21 @@ body.admin-compact:not(.reseller-compact) .amazon-actions button{margin:0;white-
 
 /* Revendeur : même largeur de contenu que le propriétaire sur ordinateur. */
 @media(min-width:601px){body.admin-compact.reseller-compact #app{width:calc(100% - 24px);max-width:760px;box-sizing:border-box;margin-inline:auto;padding:8px 0}body.admin-compact.reseller-compact #view{width:100%;min-width:0;margin:10px auto;box-sizing:border-box}}
+
+/* Navigation ordinateur : icônes, libellés et cloche séparée. */
+.desktop-notifications{display:none}
+@media(min-width:601px){
+body.admin-compact #app .portal-title{display:flex;align-items:center;justify-content:space-between;gap:12px}
+body.admin-compact #app .portal-title h1{margin:8px 0}
+body.admin-compact #app .desktop-notifications{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:6px 10px;background:#f8f5ef;color:#302b28;border:1px solid #c9a3ac;border-radius:9px;cursor:pointer}
+body.admin-compact #app .desktop-notifications svg{width:19px;height:19px}
+body.admin-compact #app .desktop-notifications span{font-size:12px;font-weight:700}
+body.admin-compact #app .desktop-notifications.is-active{background:#211e1b;color:#fff;border-color:#211e1b}
+body.admin-compact #app nav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+body.admin-compact #app nav>button[data-page]{display:flex;align-items:center;justify-content:center;gap:6px;flex:1 1 auto;width:auto;min-height:40px;padding:8px 10px;margin:0;font-size:12px;font-weight:700;border-radius:8px;white-space:nowrap}
+body.admin-compact #app nav>button[data-page] .menu-icon{display:block;width:17px;height:17px;flex:0 0 17px}
+body.admin-compact #app nav>button[data-page].alt{background:#f8f5ef;border:1px solid #d9bfc5;color:#302b28}
+body.admin-compact #app nav>button[data-page].alt:hover{background:#f0e4e5}
+body.admin-compact #app nav>button[data-page]:not(.alt){background:#211e1b;color:#fff;border-color:#211e1b}
+body.admin-compact #app nav>button[data-page="Notifications"]{display:none!important}
+}
