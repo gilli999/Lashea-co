@@ -291,3 +291,6 @@ body.admin-compact:not(.reseller-compact) #view button[data-act="notificationOpe
 body.admin-compact:not(.reseller-compact) #app dialog label{margin:4px 0!important}
 body.admin-compact:not(.reseller-compact) #app dialog .scroll{overflow-x:auto}
 }
+
+body.admin-compact:not(.reseller-compact) .amazon-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-top:5px}
+body.admin-compact:not(.reseller-compact) .amazon-actions button{margin:0;white-space:normal}
