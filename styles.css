@@ -200,3 +200,13 @@ body.admin-compact:not(.reseller-compact) #view button[data-act="notificationOpe
 body.admin-compact:not(.reseller-compact) #view .admin-card-grid section div[style*="display:grid;gap:8px;margin-top:12px"]{grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:6px!important}
 @media(min-width:601px){body.admin-compact:not(.reseller-compact) #app nav{display:flex;flex-wrap:wrap;gap:5px}body.admin-compact:not(.reseller-compact) #app nav>button[data-page]{flex:1 1 auto;margin:0;font-size:12px;padding:7px 8px}body.admin-compact:not(.reseller-compact) #view .admin-dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body.admin-compact:not(.reseller-compact) #view .admin-dashboard-grid>section:first-child{grid-column:1/-1}}
 @media(max-width:600px){body.admin-compact:not(.reseller-compact) #app{width:calc(100% - 16px)}body.admin-compact:not(.reseller-compact) #view section{padding:8px!important}body.admin-compact:not(.reseller-compact) #view .admin-dashboard-grid>section:first-child>div{grid-template-columns:repeat(2,minmax(0,1fr))!important}body.admin-compact:not(.reseller-compact) #view td{padding:4px 0}body.admin-compact:not(.reseller-compact) #view .admin-card-grid button[data-act]{min-height:44px!important}}
+
+
+/* Revendeur : séparation des produits et formulaires compacts */
+body.reseller-compact #view form.own-request-form{gap:10px}
+body.reseller-compact #view form.own-request-form>*{flex:0 0 auto}
+body.reseller-compact #view form.own-request-form>button[type="submit"]{height:44px;min-height:44px;max-height:44px;padding:8px 12px}
+body.reseller-compact .own-inventory-wrap .own-request-table{display:grid;gap:10px;background:transparent;border:0;padding:0}
+body.reseller-compact .own-inventory-wrap .own-inventory-item{background:#f6f2ed;border:1px solid #c9a3ac;border-radius:8px;padding:10px}
+body.reseller-compact .own-request-actions{margin:0 0 10px;padding:8px 0 0;border-top:1px solid #c9a3ac;gap:8px}
+body.reseller-compact .own-request-actions button{background:transparent;border:0;text-decoration:underline;text-underline-offset:3px;font-size:12px;min-height:36px;padding:5px}
