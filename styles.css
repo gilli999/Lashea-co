@@ -307,3 +307,6 @@ body.admin-compact:not(.reseller-compact) .amazon-actions button{margin:0;white-
 #app .lashea-confirm-delete .success-symbol{color:#a33;border-color:#a33}#app .lashea-confirm-delete .confirm-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}#app .lashea-confirm-delete button[data-cancel]{background:transparent!important;color:#211e1b!important;border:1px solid #c9a3ac!important}#app .lashea-confirm-delete button[data-confirm]{background:#a33!important;color:#fff!important;border-color:#a33!important}
 
 #view .amazon-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}#view .amazon-heading h2{margin:0}#view .amazon-actions button[data-act=amazonSale]{background:#211e1b;color:white;border-color:#211e1b}#view .amazon-history>summary{font-weight:700;cursor:pointer;padding:5px 0}#view .amazon-product{margin-bottom:5px}
+
+/* Revendeur : même largeur de contenu que le propriétaire sur ordinateur. */
+@media(min-width:601px){body.admin-compact.reseller-compact #app{width:calc(100% - 24px);max-width:760px;box-sizing:border-box;margin-inline:auto;padding:8px 0}body.admin-compact.reseller-compact #view{width:100%;min-width:0;margin:10px auto;box-sizing:border-box}}
