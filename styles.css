@@ -340,3 +340,13 @@ body.admin-compact #app nav>button[data-page="Notifications"]{display:none!impor
 #view .settings-category h3{font-size:14px;margin:8px 0 4px;font-weight:700}
 #view .settings-category form>button{align-self:flex-start;max-width:100%}
 @media(max-width:600px){#view .settings-category form>button{align-self:stretch}#view .settings-category-title{font-size:16px;margin-bottom:6px;padding-bottom:6px}}
+
+/* En-tête ordinateur : marque centrée et accès au second portail à droite. */
+.desktop-portal-label{display:none}
+@media(min-width:601px){
+body.admin-compact header{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-rows:auto auto;align-items:center;gap:3px 12px;padding:12px 16px}
+body.admin-compact header .logo{grid-column:2;grid-row:1;justify-self:center;text-align:center}
+body.admin-compact header .mobile-portal-label{display:none}
+body.admin-compact header .desktop-portal-label{display:block;grid-column:2;grid-row:2;justify-self:center;text-align:center;font-size:11px;letter-spacing:2px}
+body.admin-compact header>a:last-child{grid-column:3;grid-row:1 / 3;justify-self:end}
+}
