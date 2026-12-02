@@ -213,3 +213,51 @@ body.reseller-compact .own-request-actions button{background:transparent;border:
 
 body.reseller-compact #view .own-financial{margin:5px 0;padding:6px;border:1px solid var(--accent);border-radius:9px;background:var(--panel);box-shadow:var(--edge-glow)}
 body.reseller-compact #view .own-financial-title{display:block;margin-bottom:4px}
+
+/* Admin mobile only: compact layout across all pages and dialogs. */
+@media screen and (max-width:600px){
+body.admin-compact:not(.reseller-compact){font-size:13px}
+body.admin-compact:not(.reseller-compact) header{padding:6px 8px;gap:2px 6px}
+body.admin-compact:not(.reseller-compact) header .logo{font-size:21px}
+body.admin-compact:not(.reseller-compact) header>a:last-child{padding:6px 8px}
+body.admin-compact:not(.reseller-compact) #app{width:calc(100% - 12px);padding:5px 0}
+body.admin-compact:not(.reseller-compact) #app .mobile-toolbar{margin-bottom:5px;gap:5px}
+body.admin-compact:not(.reseller-compact) #app .mobile-toolbar button{min-height:40px;min-width:40px;padding:5px}
+body.admin-compact:not(.reseller-compact) #app .notice{padding:5px 7px;margin:0}
+body.admin-compact:not(.reseller-compact) #view{margin:5px auto}
+body.admin-compact:not(.reseller-compact) #view section{padding:7px!important;margin:0 0 5px}
+body.admin-compact:not(.reseller-compact) #view h2,body.admin-compact:not(.reseller-compact) #app dialog h2{font-size:17px;margin:0 0 4px}
+body.admin-compact:not(.reseller-compact) #view h3{font-size:14px;margin:5px 0 3px}
+body.admin-compact:not(.reseller-compact) #view p{margin:2px 0 4px}
+body.admin-compact:not(.reseller-compact) #view hr{margin:4px 0}
+body.admin-compact:not(.reseller-compact) #view .grid,body.admin-compact:not(.reseller-compact) #view .admin-card-grid,body.admin-compact:not(.reseller-compact) #view .admin-dashboard-grid,body.admin-compact:not(.reseller-compact) #view #accountCards{gap:5px}
+body.admin-compact:not(.reseller-compact) #view .tile{padding:5px 6px;font-size:12px}
+body.admin-compact:not(.reseller-compact) #view .tile strong{font-size:18px;margin-top:1px}
+body.admin-compact:not(.reseller-compact) #view .admin-dashboard-grid>section:first-child>div{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+body.admin-compact:not(.reseller-compact) #view button:not(.tile),body.admin-compact:not(.reseller-compact) #view .admin-card-grid button[data-act],body.admin-compact:not(.reseller-compact) #app dialog button{min-height:36px!important;height:auto!important;padding:5px 7px;font-size:12px;line-height:1.25}
+body.admin-compact:not(.reseller-compact) #view .action-menu summary{width:36px;height:36px}
+body.admin-compact:not(.reseller-compact) #view input:not([type=checkbox]):not([type=hidden]),body.admin-compact:not(.reseller-compact) #view select,body.admin-compact:not(.reseller-compact) #app dialog input:not([type=checkbox]):not([type=hidden]),body.admin-compact:not(.reseller-compact) #app dialog select{min-height:36px;font-size:14px;padding:5px 7px}
+body.admin-compact:not(.reseller-compact) #view form,body.admin-compact:not(.reseller-compact) #app dialog form{gap:5px;margin:4px 0}
+body.admin-compact:not(.reseller-compact) #view form>*,body.admin-compact:not(.reseller-compact) #app dialog form>*{flex:0 0 auto;min-width:0}
+body.admin-compact:not(.reseller-compact) #view form[data-action="settingsPayment"]{gap:5px}
+body.admin-compact:not(.reseller-compact) #view label,body.admin-compact:not(.reseller-compact) #app dialog label{font-size:12px;gap:2px}
+body.admin-compact:not(.reseller-compact) #view textarea,body.admin-compact:not(.reseller-compact) #app dialog textarea{width:100%;min-height:42px;padding:5px;font:inherit}
+body.admin-compact:not(.reseller-compact) #view [style*="margin:8px 0"]{margin:3px 0!important}
+body.admin-compact:not(.reseller-compact) #view [style*="margin-top:12px"]{margin-top:5px!important}
+body.admin-compact:not(.reseller-compact) #view [style*="padding:12px"],body.admin-compact:not(.reseller-compact) #view [style*="padding:10px"]{padding:5px!important}
+body.admin-compact:not(.reseller-compact) #view [style*="gap:10px"],body.admin-compact:not(.reseller-compact) #view [style*="gap:8px"]{gap:5px!important}
+body.admin-compact:not(.reseller-compact) #view table{margin:3px 0}
+body.admin-compact:not(.reseller-compact) #view tbody{gap:4px}
+body.admin-compact:not(.reseller-compact) #view tbody tr{padding:3px 5px}
+body.admin-compact:not(.reseller-compact) #view td{padding:3px 0;gap:4px;line-height:1.25}
+body.admin-compact:not(.reseller-compact) #view td::before{font-size:11px}
+body.admin-compact:not(.reseller-compact) #view button[data-act="notificationOpen"]{margin:3px 0!important;padding:6px 7px!important}
+body.admin-compact:not(.reseller-compact) #app dialog{padding:10px!important;max-height:90dvh;overflow:auto}
+body.admin-compact:not(.reseller-compact) #app nav{padding:14px 12px;gap:4px}
+body.admin-compact:not(.reseller-compact) #app nav .mobile-menu-heading{padding-bottom:10px;margin-bottom:6px}
+body.admin-compact:not(.reseller-compact) #app nav>button[data-page]{min-height:40px;padding:7px 10px;gap:8px}
+body.admin-compact:not(.reseller-compact) #app footer{padding:8px 4px!important}
+}
+@media screen and (max-width:360px){
+body.admin-compact:not(.reseller-compact) #view .admin-dashboard-grid>section:first-child>div{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
