@@ -261,3 +261,33 @@ body.admin-compact:not(.reseller-compact) #app footer{padding:8px 4px!important}
 @media screen and (max-width:360px){
 body.admin-compact:not(.reseller-compact) #view .admin-dashboard-grid>section:first-child>div{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
+
+/* Admin mobile: compact actual content layouts, not just spacing. */
+@media(max-width:600px){
+body.admin-compact:not(.reseller-compact) #view .admin-card-grid section div[style*="display:grid;gap:8px;margin-top:12px"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px!important;margin-top:4px!important}
+body.admin-compact:not(.reseller-compact) #view .admin-card-grid section div[style*="display:grid;gap:8px;margin-top:12px"]>button:last-child:nth-child(odd){grid-column:1/-1}
+body.admin-compact:not(.reseller-compact) #view .admin-card-grid button[data-act]{min-height:34px!important;padding:4px 6px!important}
+body.admin-compact:not(.reseller-compact) #view .admin-card-grid section>div[style*="grid-template-columns:2fr"]{padding:4px 6px!important;gap:3px!important}
+body.admin-compact:not(.reseller-compact) #view .admin-card-grid section>div[style*="justify-content:space-between"][style*="margin:8px 0"]{margin:2px 0!important;line-height:1.2}
+body.admin-compact:not(.reseller-compact) #view .admin-card-grid .tile{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:5px;font-size:11px}
+body.admin-compact:not(.reseller-compact) #view .admin-card-grid .tile strong{margin:0;font-size:16px}
+body.admin-compact:not(.reseller-compact) #view .scroll{overflow-x:auto}
+body.admin-compact:not(.reseller-compact) #view .scroll table{display:table;width:100%;font-size:12px;border-collapse:collapse}
+body.admin-compact:not(.reseller-compact) #view .scroll thead{display:table-header-group;position:static;width:auto;height:auto;overflow:visible;clip-path:none}
+body.admin-compact:not(.reseller-compact) #view .scroll tbody{display:table-row-group}
+body.admin-compact:not(.reseller-compact) #view .scroll tr{display:table-row;width:auto;border:0;padding:0}
+body.admin-compact:not(.reseller-compact) #view .scroll th,body.admin-compact:not(.reseller-compact) #view .scroll td{display:table-cell;width:auto;padding:5px 4px;text-align:left;vertical-align:middle;white-space:normal;overflow-wrap:normal;border-bottom:1px solid var(--line)}
+body.admin-compact:not(.reseller-compact) #view .scroll td::before{display:none}
+body.admin-compact:not(.reseller-compact) #view .scroll td button{width:auto;min-width:0;margin:1px}
+body.admin-compact:not(.reseller-compact) #view .scroll td input{min-width:55px}
+body.admin-compact:not(.reseller-compact) #view #accountCards section>div[style*="justify-content:space-between"]{gap:4px}
+body.admin-compact:not(.reseller-compact) #view #accountCards section>div[style*="justify-content:space-between"]>span{padding:3px 5px!important;font-size:11px}
+body.admin-compact:not(.reseller-compact) #view details:not(.action-menu){padding:5px 6px!important;margin:4px 0!important}
+body.admin-compact:not(.reseller-compact) #view details:not(.action-menu)>div{padding-top:4px!important}
+body.admin-compact:not(.reseller-compact) #view form[data-action="settingsPayment"]{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:5px}
+body.admin-compact:not(.reseller-compact) #view form[data-action="settingsPayment"]>h3,body.admin-compact:not(.reseller-compact) #view form[data-action="settingsPayment"]>p,body.admin-compact:not(.reseller-compact) #view form[data-action="settingsPayment"]>label:has(textarea),body.admin-compact:not(.reseller-compact) #view form[data-action="settingsPayment"]>select{grid-column:1/-1}
+body.admin-compact:not(.reseller-compact) #view form[data-action="settingsPayment"]>label{margin:0!important}
+body.admin-compact:not(.reseller-compact) #view button[data-act="notificationOpen"]{padding:5px 6px!important;gap:5px!important;line-height:1.2}
+body.admin-compact:not(.reseller-compact) #app dialog label{margin:4px 0!important}
+body.admin-compact:not(.reseller-compact) #app dialog .scroll{overflow-x:auto}
+}
