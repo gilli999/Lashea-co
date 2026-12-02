@@ -210,3 +210,6 @@ body.reseller-compact .own-inventory-wrap .own-request-table{display:grid;gap:10
 body.reseller-compact .own-inventory-wrap .own-inventory-item{background:#f6f2ed;border:1px solid #c9a3ac;border-radius:8px;padding:10px}
 body.reseller-compact .own-request-actions{margin:0 0 10px;padding:8px 0 0;border-top:1px solid #c9a3ac;gap:8px}
 body.reseller-compact .own-request-actions button{background:transparent;border:0;text-decoration:underline;text-underline-offset:3px;font-size:12px;min-height:36px;padding:5px}
+
+body.reseller-compact #view .own-financial{margin:5px 0;padding:6px;border:1px solid var(--accent);border-radius:9px;background:var(--panel);box-shadow:var(--edge-glow)}
+body.reseller-compact #view .own-financial-title{display:block;margin-bottom:4px}
